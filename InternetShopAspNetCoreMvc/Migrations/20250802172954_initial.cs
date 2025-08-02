@@ -3,6 +3,8 @@ using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
 
+#pragma warning disable CA1814 // Prefer jagged arrays over multidimensional
+
 namespace InternetShopAspNetCoreMvc.Migrations
 {
     /// <inheritdoc />
@@ -138,6 +140,15 @@ namespace InternetShopAspNetCoreMvc.Migrations
                         column: x => x.ProductId,
                         principalTable: "Products",
                         principalColumn: "Id");
+                });
+
+            migrationBuilder.InsertData(
+                table: "Users",
+                columns: new[] { "Id", "Address", "CreatedAt", "Email", "Fullname", "Username" },
+                values: new object[,]
+                {
+                    { 1, "test-1", new DateTime(2025, 8, 2, 17, 29, 54, 455, DateTimeKind.Utc).AddTicks(9156), "vasya@gmail.com", "Vasya Pupkin", "Vasya" },
+                    { 2, "test-2", new DateTime(2025, 8, 2, 17, 29, 54, 455, DateTimeKind.Utc).AddTicks(9177), "petya@gmail.com", "Petya Pupkin", "Petya" }
                 });
 
             migrationBuilder.CreateIndex(

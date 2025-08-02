@@ -205,7 +205,7 @@ namespace InternetShopAspNetCoreMvc.Migrations
                         {
                             Id = 1,
                             Address = "test-1",
-                            CreatedAt = new DateTime(2023, 10, 12, 18, 29, 7, 330, DateTimeKind.Utc).AddTicks(7717),
+                            CreatedAt = new DateTime(2025, 8, 2, 17, 29, 54, 455, DateTimeKind.Utc).AddTicks(9156),
                             Email = "vasya@gmail.com",
                             Fullname = "Vasya Pupkin",
                             Username = "Vasya"
@@ -214,7 +214,7 @@ namespace InternetShopAspNetCoreMvc.Migrations
                         {
                             Id = 2,
                             Address = "test-2",
-                            CreatedAt = new DateTime(2023, 10, 12, 18, 29, 7, 330, DateTimeKind.Utc).AddTicks(7735),
+                            CreatedAt = new DateTime(2025, 8, 2, 17, 29, 54, 455, DateTimeKind.Utc).AddTicks(9177),
                             Email = "petya@gmail.com",
                             Fullname = "Petya Pupkin",
                             Username = "Petya"

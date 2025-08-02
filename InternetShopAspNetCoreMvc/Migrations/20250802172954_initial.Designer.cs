@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace InternetShopAspNetCoreMvc.Migrations
 {
     [DbContext(typeof(InternetShopDbContext))]
-    [Migration("20231012171156_added-seed-with-users")]
-    partial class addedseedwithusers
+    [Migration("20250802172954_initial")]
+    partial class initial
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -208,7 +208,7 @@ namespace InternetShopAspNetCoreMvc.Migrations
                         {
                             Id = 1,
                             Address = "test-1",
-                            CreatedAt = new DateTime(2023, 10, 12, 17, 11, 56, 291, DateTimeKind.Utc).AddTicks(7160),
+                            CreatedAt = new DateTime(2025, 8, 2, 17, 29, 54, 455, DateTimeKind.Utc).AddTicks(9156),
                             Email = "vasya@gmail.com",
                             Fullname = "Vasya Pupkin",
                             Username = "Vasya"
@@ -217,7 +217,7 @@ namespace InternetShopAspNetCoreMvc.Migrations
                         {
                             Id = 2,
                             Address = "test-2",
-                            CreatedAt = new DateTime(2023, 10, 12, 17, 11, 56, 291, DateTimeKind.Utc).AddTicks(7176),
+                            CreatedAt = new DateTime(2025, 8, 2, 17, 29, 54, 455, DateTimeKind.Utc).AddTicks(9177),
                             Email = "petya@gmail.com",
                             Fullname = "Petya Pupkin",
                             Username = "Petya"
